@@ -1,0 +1,38 @@
+view,source,id,label,x_px,y_px,evidence,uncertainty_px,coordinate_space
+front,01-front-000.png,F01,chin,505,345,VISIBLE,6,original 1024x1536; origin top-left
+front,01-front-000.png,F02,cheek L,423,280,VISIBLE,7,original 1024x1536; origin top-left
+front,01-front-000.png,F03,cheek R,590,280,VISIBLE,7,original 1024x1536; origin top-left
+front,01-front-000.png,F04,jaw L,445,319,VISIBLE,7,original 1024x1536; origin top-left
+front,01-front-000.png,F05,jaw R,568,319,VISIBLE,7,original 1024x1536; origin top-left
+front,01-front-000.png,F06,forehead,505,155,VISIBLE,8,original 1024x1536; origin top-left
+front,01-front-000.png,F07,temple L,413,208,PARTLY_OCCLUDED,12,original 1024x1536; origin top-left
+front,01-front-000.png,F08,temple R,594,208,PARTLY_OCCLUDED,12,original 1024x1536; origin top-left
+front,01-front-000.png,F09,eye L,465,219,VISIBLE,4,original 1024x1536; origin top-left
+front,01-front-000.png,F10,eye R,550,219,VISIBLE,4,original 1024x1536; origin top-left
+front,01-front-000.png,F11,nose tip,505,269,VISIBLE,5,original 1024x1536; origin top-left
+front,01-front-000.png,F12,scalp top?,505,80,INFERRED_HIDDEN,30,original 1024x1536; origin top-left
+045,02-three-quarter-045.png,Q01,chin,584,344,VISIBLE,7,original 1024x1536; origin top-left
+045,02-three-quarter-045.png,Q02,near cheek,510,276,SURFACE_NOT_CONTOUR,10,original 1024x1536; origin top-left
+045,02-three-quarter-045.png,Q03,far cheek contour,613,282,VISIBLE,7,original 1024x1536; origin top-left
+045,02-three-quarter-045.png,Q04,jaw,540,332,VISIBLE,8,original 1024x1536; origin top-left
+045,02-three-quarter-045.png,Q05,forehead,602,170,VISIBLE,8,original 1024x1536; origin top-left
+045,02-three-quarter-045.png,Q06,nose tip,604,270,VISIBLE,5,original 1024x1536; origin top-left
+045,02-three-quarter-045.png,Q07,ear center,428,253,VISIBLE,6,original 1024x1536; origin top-left
+045,02-three-quarter-045.png,Q08,temple?,482,203,PARTLY_OCCLUDED,15,original 1024x1536; origin top-left
+profile,03-profile-090.png,P01,chin tip,580,335,VISIBLE,7,original 1024x1536; origin top-left
+profile,03-profile-090.png,P02,forehead,598,184,VISIBLE,8,original 1024x1536; origin top-left
+profile,03-profile-090.png,P03,nose tip,618,264,VISIBLE,5,original 1024x1536; origin top-left
+profile,03-profile-090.png,P04,subnasal,600,281,VISIBLE,6,original 1024x1536; origin top-left
+profile,03-profile-090.png,P05,jaw-neck turn,535,337,VISIBLE,8,original 1024x1536; origin top-left
+profile,03-profile-090.png,P06,ear center,467,252,VISIBLE,6,original 1024x1536; origin top-left
+profile,03-profile-090.png,P07,occiput hair,336,190,HAIR_ONLY,8,original 1024x1536; origin top-left
+profile,03-profile-090.png,P08,occiput skull?,365,190,INFERRED_HIDDEN,30,original 1024x1536; origin top-left
+profile,03-profile-090.png,P09,scalp top?,468,82,INFERRED_HIDDEN,30,original 1024x1536; origin top-left
+profile,03-profile-090.png,P10,nape hair,445,320,HAIR_ONLY,8,original 1024x1536; origin top-left
+back,04-back-180.png,B01,hair crown,506,45,HAIR_ONLY,8,original 1024x1536; origin top-left
+back,04-back-180.png,B02,hair L,366,172,HAIR_ONLY,8,original 1024x1536; origin top-left
+back,04-back-180.png,B03,hair R,646,172,HAIR_ONLY,8,original 1024x1536; origin top-left
+back,04-back-180.png,B04,nape hair,508,323,HAIR_ONLY,9,original 1024x1536; origin top-left
+back,04-back-180.png,B05,ear L,397,262,VISIBLE,7,original 1024x1536; origin top-left
+back,04-back-180.png,B06,ear R,621,262,VISIBLE,7,original 1024x1536; origin top-left
+back,04-back-180.png,B07,occiput center?,508,185,INFERRED_HIDDEN,35,original 1024x1536; origin top-left

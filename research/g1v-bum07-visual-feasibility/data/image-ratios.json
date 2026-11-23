@@ -1,0 +1,9 @@
+{
+  "measurement_type": "MANUALLY_ANNOTATED_2D_PROXY_NOT_MESH",
+  "front_cheek_width_px": 167,
+  "front_jaw_width_px": 123,
+  "front_eye_center_span_px": 85,
+  "jaw_to_cheek": 0.7365269461077845,
+  "eye_span_to_cheek": 0.5089820359281437,
+  "uncertainty": "Endpoint uncertainty in landmarks.csv; cheek width \u00b114px worst case, jaw \u00b114px, eyes \u00b18px. No calibrated H; do not equate these to design ratios."
+}

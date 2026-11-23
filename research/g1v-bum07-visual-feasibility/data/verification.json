@@ -1,0 +1,18 @@
+{
+  "baseline": "841fd7c424bce71ee7418c3cd7955feacfd4ff49",
+  "branch": "research/g1v-bum07-visual-feasibility",
+  "source_integrity": "PASS",
+  "annotation_schema": "PASS_37_2D_LANDMARKS",
+  "images_visually_reviewed": [
+    "P51_B",
+    "P52R_front",
+    "P52R_045",
+    "P52R_profile",
+    "P52R_back"
+  ],
+  "geometry_operations": 0,
+  "reconstruction": "NOT_TESTED",
+  "feasibility": "CONDITIONAL_UNDERCONSTRAINED",
+  "art_improvement": "NOT_PROVEN",
+  "next_stage": "NOT_STARTED"
+}

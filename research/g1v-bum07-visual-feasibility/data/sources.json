@@ -1,0 +1,23 @@
+[
+  {
+    "source": "research/p52r-bum07-design-lock/turnaround/01-front-000.png",
+    "sha256": "d6eead008a7db8696d798c6088b1acde4fbe5648433aff44a018dd75da08f094"
+  },
+  {
+    "source": "research/p52r-bum07-design-lock/turnaround/02-three-quarter-045.png",
+    "sha256": "c5325f04986a6486204c6d11a826cdc88e9f3b7cfb077f1d1c15920811286580"
+  },
+  {
+    "source": "research/p52r-bum07-design-lock/turnaround/03-profile-090.png",
+    "sha256": "8b58220172e2c4a90db44903773d43c77ddb16c3a0847289795044fde6605ad6"
+  },
+  {
+    "source": "research/p52r-bum07-design-lock/turnaround/04-back-180.png",
+    "sha256": "935fc5f339de736c1d9f3ae68276e9ac3136d394224624a44f390ec038a0a350"
+  },
+  {
+    "source": "research/p51-bum07-art-direction/concepts/B-gio-san-co.png",
+    "sha256": "6f62491978a2620b2184cbcc67ed9970b1df724491630716bdca3f5bc81d9332",
+    "use": "Viewed art direction; no neutral coordinate transfer from smiling P5.1"
+  }
+]
