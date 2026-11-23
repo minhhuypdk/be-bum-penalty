@@ -1,0 +1,10 @@
+{
+  "integrity_verifier": "PASS",
+  "pdf_pages": 7,
+  "pdf_profile_page_visually_checked": true,
+  "geometry_rounds": 2,
+  "technical": "PASS_SCOPED_GEOMETRY_AND_SETUP_CHECKS",
+  "art": "FAIL_G1_ART_TARGET_WITH_PARTIAL_GEOMETRIC_PROGRESS",
+  "owner_approval": "PENDING",
+  "next_stage_started": false
+}

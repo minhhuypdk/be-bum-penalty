@@ -1,0 +1,24 @@
+{
+  "method": "AI_ASSISTED_BLENDER_GEOMETRY_EDIT",
+  "round": 2,
+  "manual_human_sculpt_claimed": false,
+  "script": "scripts/sculpt-round2.py",
+  "input_round1_sha256": "045653b173c3c3410af33e801ad29213d8acfa0a07a32a38204adb1b5f0bec19",
+  "regions": [
+    "lower_cheeks",
+    "jaw",
+    "chin"
+  ],
+  "tools": [
+    "Controlled proportional Basis coordinate edit"
+  ],
+  "identified_issues": "See round1/ART-REVIEW.md; pointed lowest chin and planar lower-cheek/jaw at45",
+  "preserved_from_R1": "Forehead/upper cranium/posterior unchanged by round2 field (tiny analytic tails below audit threshold may remain)",
+  "controls_H": {
+    "chin_backward_max": 0.025,
+    "chin_up_max": 0.02,
+    "lateral_cheek_forward_max": 0.01
+  },
+  "max_rounds_reached": true,
+  "feature_detail_policy": "No eyelid/lip/teeth/expression/hair sculpt"
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "file": "reference/P55-before/donor-back-180.png",
+    "sha256": "4c2b65be601b34236c8b87248d691b867a76b88f4b2f21f4792b3dea6456e9a4",
+    "source": "P55 actual Blender render byte-preserved, not newly AI-generated"
+  },
+  {
+    "file": "reference/P55-before/donor-front-000.png",
+    "sha256": "a9510cdd92b9f6aaeec56f92833de2391a9007e00c59852c513a3f813d8a839e",
+    "source": "P55 actual Blender render byte-preserved, not newly AI-generated"
+  },
+  {
+    "file": "reference/P55-before/donor-profile-090.png",
+    "sha256": "5184839a2128728d597ccfdd98b2da98b22972caccd6477c0cbccd563fd0c91d",
+    "source": "P55 actual Blender render byte-preserved, not newly AI-generated"
+  },
+  {
+    "file": "reference/P55-before/donor-three-quarter-045.png",
+    "sha256": "d7335c941ab9cc9a74f0461fb9bf0207f2d3fd30ca63d9efb7d2a1aa3f3c7530",
+    "source": "P55 actual Blender render byte-preserved, not newly AI-generated"
+  }
+]

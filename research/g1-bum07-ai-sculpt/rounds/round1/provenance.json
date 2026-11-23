@@ -1,0 +1,50 @@
+{
+  "method": "AI_ASSISTED_BLENDER_GEOMETRY_EDIT",
+  "round": 1,
+  "manual_human_sculpt_claimed": false,
+  "script": "scripts/sculpt-round1.py",
+  "input_sha256": "2cbed040131586b1ba601b1e7a9ea0dba27b7df06ae8a34649c2e3169f3fe036",
+  "regions": [
+    "skull",
+    "forehead",
+    "temples",
+    "cheeks",
+    "jaw",
+    "chin",
+    "occiput"
+  ],
+  "tools": [
+    "Blender Python Basis coordinate edit",
+    "broad proportional displacement fields",
+    "three neighbour displacement-blend passes"
+  ],
+  "stages": [
+    {
+      "stage": "G1.1_FRONT",
+      "intent": "Broad oval/temple/cheek/jaw/chin form; no eyelid/lip detailing",
+      "vertices_changed_over_1e5H": 266,
+      "max_increment_H": 0.02215397383566941
+    },
+    {
+      "stage": "G1.2_PROFILE",
+      "intent": "Reduce posterior depth; soften forehead/front-plane/chin relationship, no new nose/mouth geometry",
+      "vertices_changed_over_1e5H": 318,
+      "max_increment_H": 0.08651402650461824
+    },
+    {
+      "stage": "G1.3_THREE_QUARTER",
+      "intent": "Blend broad temple-cheek-jaw displacement, protecting central facial features",
+      "vertices_changed_over_1e5H": 184,
+      "max_increment_H": 0.004333910866611004
+    },
+    {
+      "stage": "G1.4_BACK",
+      "intent": "Balance posterior cranial width and lower occiput, no hair",
+      "vertices_changed_over_1e5H": 76,
+      "max_increment_H": 0.009266406124340282
+    }
+  ],
+  "preset_values": "All design keys0; Basis active",
+  "key_policy": "Only Basis coordinates and matching mesh vertices edited; other9design key coordinates preserved exactly; future mixed presets not tested",
+  "feature_detail_policy": "Broad planes only; no dedicated eyelid/lip/teeth/expression/hair edits"
+}

@@ -1,0 +1,54 @@
+{
+  "round": 1,
+  "native_sha256": "045653b173c3c3410af33e801ad29213d8acfa0a07a32a38204adb1b5f0bec19",
+  "engine": "Blender4.3.2 CyclesCPU32samples, seed0; no AI/postprocessing",
+  "resolution": [
+    1200,
+    1600
+  ],
+  "same_model_all_views": true,
+  "fixed_setup_matches_baseline": true,
+  "renders": [
+    {
+      "angle": 0,
+      "file": "renders/head-front-000.png",
+      "sha256": "7efffdc7529282417df637328abf435374f68ffbe2d5ef4eed76de0011607031",
+      "duration_seconds": 23.774,
+      "head_data_unchanged_during_render": true,
+      "camera": "P55_ORTHO_000",
+      "type": "ORTHO",
+      "ortho_scale": 1.5
+    },
+    {
+      "angle": 45,
+      "file": "renders/head-three-quarter-045.png",
+      "sha256": "308b806c30037a5807c150c7c173188f53137c27b05137d78272ac7d827c21b5",
+      "duration_seconds": 23.014,
+      "head_data_unchanged_during_render": true,
+      "camera": "P55_ORTHO_045",
+      "type": "ORTHO",
+      "ortho_scale": 1.5
+    },
+    {
+      "angle": 90,
+      "file": "renders/head-profile-090.png",
+      "sha256": "7bb444d964fe272aecef6c9c1a1f930798c14305a523cc6c59f011ca96f1bb55",
+      "duration_seconds": 23.172,
+      "head_data_unchanged_during_render": true,
+      "camera": "P55_ORTHO_090",
+      "type": "ORTHO",
+      "ortho_scale": 1.5
+    },
+    {
+      "angle": 180,
+      "file": "renders/head-back-180.png",
+      "sha256": "e2d266bfafccec289f7e946636b24da1e107c5ef378ffc98ff4d90f609b14351",
+      "duration_seconds": 22.329,
+      "head_data_unchanged_during_render": true,
+      "camera": "P55_ORTHO_180",
+      "type": "ORTHO",
+      "ortho_scale": 1.5
+    }
+  ],
+  "art_approval": "PENDING"
+}
