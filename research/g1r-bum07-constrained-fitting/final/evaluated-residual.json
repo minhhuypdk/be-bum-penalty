@@ -1,0 +1,20 @@
+{
+  "front": {
+    "samples": 100,
+    "mean_px": 3.8140848575542634,
+    "rms_px": 3.8430617111532253,
+    "max_px": 5.335128198416329,
+    "tolerance_px": 7,
+    "within_tolerance_fraction": 1.0,
+    "method": "evaluated Subsurf1 edge-section envelope at100heights, fixed weak-perspective projection; not raster render silhouette"
+  },
+  "profile": {
+    "samples": 100,
+    "mean_px": 6.704251508333642,
+    "rms_px": 8.458368743967622,
+    "max_px": 33.33475086934865,
+    "tolerance_px": 8,
+    "within_tolerance_fraction": 0.75,
+    "method": "evaluated Subsurf1 edge-section envelope at100heights, fixed weak-perspective projection; not raster render silhouette"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "native_reopened": "PASS",
+  "raw_saved_geometry_matches_audit": true,
+  "UV_keys_topology": "PASS",
+  "camera_lights_materials_subdivision_setup": "PASS_EXCEPT_DISCLOSED_TITLE",
+  "evaluated_triangle_orientation_reversals_vs_donor": 0,
+  "evaluated_tiny_triangle_count": 0,
+  "technical_geometry_result": "PASS_SCOPED",
+  "native_sha256": "822789aaa85ca7cddc6d69e0b813207563f05b7c537639b13a1923fda1552ba8"
+}

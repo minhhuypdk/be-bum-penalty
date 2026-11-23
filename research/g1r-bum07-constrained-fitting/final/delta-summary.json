@@ -1,0 +1,12 @@
+{
+  "changed_vertices_from_donor_above_1e_5H": 318,
+  "max_delta_from_donor_H": 0.08799286382854263,
+  "mean_delta_from_donor_H": 0.02757606276263188,
+  "changed_vertices_from_G1AI_above_1e_5H": 318,
+  "max_delta_from_G1AI_H": 0.13229748901686647,
+  "face_orientation_reversals": 0,
+  "triangle_area_ratio_min": 0.7208090650147227,
+  "triangle_area_ratio_max": 1.887599953737393,
+  "G1V_37_landmark_csv_sha256": "2de52b01165faae0a3384c7cf8738f3a940c8659c384929c422ff8a72052e321",
+  "G1V_usage": "F01/F02-F05 guide front trace; F09/F10/F11 eye/nose guide anchor; P02-P05 guide profile. 45/back/hidden/ear landmarks NOT fitting constraints. Raw visible skin trace refined in contours.json."
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "case": "tolerance_loose",
+    "max_45_projection_delta_px": 2.512285784929632,
+    "rms_45_projection_delta_px": 0.5666541023235955,
+    "residual": {
+      "front": {
+        "samples": 40,
+        "mean_px": 1.534265943839173,
+        "rms_px": 1.6411253984011067,
+        "max_px": 2.979054331624531,
+        "note": "cage section-envelope at fixed heights; not evaluated render contour"
+      },
+      "profile": {
+        "samples": 40,
+        "mean_px": 4.8417656764982535,
+        "rms_px": 7.116913614387467,
+        "max_px": 20.721308323823916,
+        "note": "cage section-envelope at fixed heights; not evaluated render contour"
+      }
+    }
+  },
+  {
+    "case": "tolerance_tight",
+    "max_45_projection_delta_px": 1.6088670696142942,
+    "rms_45_projection_delta_px": 0.36329203649624503,
+    "residual": {
+      "front": {
+        "samples": 40,
+        "mean_px": 1.3817996262695467,
+        "rms_px": 1.447805789360307,
+        "max_px": 2.5685585570713445,
+        "note": "cage section-envelope at fixed heights; not evaluated render contour"
+      },
+      "profile": {
+        "samples": 40,
+        "mean_px": 3.6956723571031618,
+        "rms_px": 5.645250458356215,
+        "max_px": 21.98511897198813,
+        "note": "cage section-envelope at fixed heights; not evaluated render contour"
+      }
+    }
+  },
+  {
+    "case": "occiput_plus",
+    "max_45_projection_delta_px": 3.178899039225653,
+    "rms_45_projection_delta_px": 2.135552511179401,
+    "residual": {
+      "front": {
+        "samples": 40,
+        "mean_px": 2.568694717942308,
+        "rms_px": 2.6771228355648047,
+        "max_px": 6.020392680414296,
+        "note": "cage section-envelope at fixed heights; not evaluated render contour"
+      },
+      "profile": {
+        "samples": 40,
+        "mean_px": 6.0165245373818745,
+        "rms_px": 7.580507774956728,
+        "max_px": 20.262933979816598,
+        "note": "cage section-envelope at fixed heights; not evaluated render contour"
+      }
+    }
+  },
+  {
+    "case": "occiput_minus",
+    "max_45_projection_delta_px": 8.250592674474554,
+    "rms_45_projection_delta_px": 2.9575499251164032,
+    "residual": {
+      "front": {
+        "samples": 40,
+        "mean_px": 0.2791715776575748,
+        "rms_px": 0.3907607303262645,
+        "max_px": 1.5605335744873607,
+        "note": "cage section-envelope at fixed heights; not evaluated render contour"
+      },
+      "profile": {
+        "samples": 40,
+        "mean_px": 2.9684538666965867,
+        "rms_px": 6.183970749777929,
+        "max_px": 30.80254212492047,
+        "note": "cage section-envelope at fixed heights; not evaluated render contour"
+      }
+    }
+  }
+]

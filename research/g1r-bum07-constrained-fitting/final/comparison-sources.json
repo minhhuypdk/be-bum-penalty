@@ -1,0 +1,50 @@
+[
+  {
+    "source": "research/g1-bum07-ai-sculpt/reference/P55-before/donor-front-000.png",
+    "sha256": "a9510cdd92b9f6aaeec56f92833de2391a9007e00c59852c513a3f813d8a839e"
+  },
+  {
+    "source": "research/g1-bum07-ai-sculpt/final/head-front-000.png",
+    "sha256": "8e3301a301114278f3bcd2dcef009cade5c64a8ac9440a1a2431326f04383e3c"
+  },
+  {
+    "source": "research/g1r-bum07-constrained-fitting/final/renders/head-front-000.png",
+    "sha256": "f02ed36b6220e9dd08a6af0c4dfe8b1396327ed495f0f46d44c5f5f23a9cafe3"
+  },
+  {
+    "source": "research/g1-bum07-ai-sculpt/reference/P55-before/donor-three-quarter-045.png",
+    "sha256": "d7335c941ab9cc9a74f0461fb9bf0207f2d3fd30ca63d9efb7d2a1aa3f3c7530"
+  },
+  {
+    "source": "research/g1-bum07-ai-sculpt/final/head-three-quarter-045.png",
+    "sha256": "42870d6b392981fa74136ea857d27d68e75fe118dc98346aedbdcdabd0595273"
+  },
+  {
+    "source": "research/g1r-bum07-constrained-fitting/final/renders/head-three-quarter-045.png",
+    "sha256": "cc295a928601d19dec668c0266f5ebf74de8efb93e1648bf5e1403e315562e56"
+  },
+  {
+    "source": "research/g1-bum07-ai-sculpt/reference/P55-before/donor-profile-090.png",
+    "sha256": "5184839a2128728d597ccfdd98b2da98b22972caccd6477c0cbccd563fd0c91d"
+  },
+  {
+    "source": "research/g1-bum07-ai-sculpt/final/head-profile-090.png",
+    "sha256": "fe2bdeb4e0a0307adb9bd6f4830e9279a129b9bd1ec7b9de27ddd8da8031fc1a"
+  },
+  {
+    "source": "research/g1r-bum07-constrained-fitting/final/renders/head-profile-090.png",
+    "sha256": "9dd7bb559f7637a8ae94e4faaa692e440d2ebf93daf7c927be608ce22c7e1f41"
+  },
+  {
+    "source": "research/g1-bum07-ai-sculpt/reference/P55-before/donor-back-180.png",
+    "sha256": "4c2b65be601b34236c8b87248d691b867a76b88f4b2f21f4792b3dea6456e9a4"
+  },
+  {
+    "source": "research/g1-bum07-ai-sculpt/final/head-back-180.png",
+    "sha256": "ddf34ff6fe99a2734d62626630a13804fec83975d1358ee431587cb0c7f95882"
+  },
+  {
+    "source": "research/g1r-bum07-constrained-fitting/final/renders/head-back-180.png",
+    "sha256": "f510c8fc7c148aefe382aeaebe802b14ce55bb3f07ad1872c719b092648d8628"
+  }
+]

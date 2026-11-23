@@ -1,0 +1,14 @@
+{
+  "main": "c3567aff87ce54adfa251895cecc2247c4d4b705",
+  "PR2": {
+    "headRefOid": "7ef321881935874e4349b486f8f2a7f4836920cd",
+    "isDraft": true,
+    "mergedAt": null,
+    "state": "OPEN"
+  },
+  "Pages_source": {
+    "branch": "main",
+    "path": "/"
+  },
+  "Supabase_requests": 0
+}

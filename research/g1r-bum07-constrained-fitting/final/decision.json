@@ -1,0 +1,15 @@
+{
+  "stage": "G1-R",
+  "geometry_integrity": "PASS_SCOPED",
+  "contour_fit": "FAIL_PROFILE_TOLERANCE",
+  "self_art_review": "FAIL_NO_CLEAR_ARTISTIC_ADVANCE",
+  "owner_approval": "PENDING",
+  "overall": "FAIL",
+  "artistic_candidates": 2,
+  "trial": 1,
+  "targeted_repair": 1,
+  "sensitivity_runs": "DIAGNOSTIC_ONLY_NOT_ART_CANDIDATES",
+  "next_stage_started": false,
+  "method2_started": false,
+  "Supabase_requests": 0
+}

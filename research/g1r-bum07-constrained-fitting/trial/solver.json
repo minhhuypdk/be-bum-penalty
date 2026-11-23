@@ -1,0 +1,37 @@
+{
+  "iterations": [
+    {
+      "iteration": 0,
+      "step": 0.125,
+      "max_update_H": 0.03294584110266459,
+      "contour_edges": {
+        "front": 11,
+        "profile": 33
+      }
+    },
+    {
+      "iteration": 1,
+      "step": 0.125,
+      "max_update_H": 0.029047116225114564,
+      "contour_edges": {
+        "front": 11,
+        "profile": 32
+      }
+    }
+  ],
+  "front": {
+    "samples": 14,
+    "mean_px": 20.609459147384992,
+    "rms_px": 31.211605600603534,
+    "max_px": 58.92321531670695,
+    "note": "cage edge midpoint to skin polyline, not evaluated render silhouette"
+  },
+  "profile": {
+    "samples": 29,
+    "mean_px": 20.89907704479251,
+    "rms_px": 22.908250549006837,
+    "max_px": 35.1119973697652,
+    "note": "cage edge midpoint to skin polyline, not evaluated render silhouette"
+  },
+  "max_delta_H": 0.06199138943671546
+}

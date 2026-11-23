@@ -1,0 +1,124 @@
+{
+  "source": "P5.2R turnaround; manually traced 2D skin only",
+  "front": [
+    [
+      505.0,
+      345.0
+    ],
+    [
+      525.0,
+      342.0
+    ],
+    [
+      545.0,
+      334.0
+    ],
+    [
+      568.0,
+      319.0
+    ],
+    [
+      582.0,
+      301.0
+    ],
+    [
+      590.0,
+      280.0
+    ],
+    [
+      594.0,
+      258.0
+    ],
+    [
+      596.0,
+      237.0
+    ],
+    [
+      594.0,
+      208.0
+    ]
+  ],
+  "profile": [
+    [
+      535.0,
+      337.0
+    ],
+    [
+      552.0,
+      344.0
+    ],
+    [
+      570.0,
+      345.0
+    ],
+    [
+      583.0,
+      339.0
+    ],
+    [
+      592.0,
+      327.0
+    ],
+    [
+      596.0,
+      307.0
+    ],
+    [
+      600.0,
+      294.0
+    ],
+    [
+      600.0,
+      281.0
+    ],
+    [
+      618.0,
+      264.0
+    ],
+    [
+      607.0,
+      247.0
+    ],
+    [
+      602.0,
+      229.0
+    ],
+    [
+      598.0,
+      211.0
+    ],
+    [
+      601.0,
+      191.0
+    ],
+    [
+      600.0,
+      175.0
+    ]
+  ],
+  "confidence": {
+    "front": "0.8; contour \u00b17px",
+    "profile": "0.7; contour \u00b18px; lip/nose weight0.25"
+  },
+  "camera": {
+    "model": "fixed weak perspective; not recovered true camera",
+    "pixels_per_H": 265,
+    "front_origin_x": 505,
+    "profile_origin_x": 470,
+    "chin_y": 345,
+    "chin_world_z": 4,
+    "yaw_front": 0,
+    "yaw_profile": 90,
+    "pitch": 0,
+    "roll": 0,
+    "optimization_bounds": "all camera variables fixed; zero camera movement",
+    "hidden_crown": "y80 is an assumption only; not a target"
+  },
+  "excluded": [
+    "hair",
+    "ears",
+    "hidden crown",
+    "occiput landmarks",
+    "45 degree view"
+  ]
+}

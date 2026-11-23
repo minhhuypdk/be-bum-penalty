@@ -1,0 +1,47 @@
+{
+  "native_sha256": "822789aaa85ca7cddc6d69e0b813207563f05b7c537639b13a1923fda1552ba8",
+  "engine": "Blender4.3.2 CyclesCPU32 samples seed0, unchanged P55 setup",
+  "resolution": [
+    1200,
+    1600
+  ],
+  "same_model": true,
+  "renders": [
+    {
+      "angle": 0,
+      "camera": "P55_ORTHO_000",
+      "type": "ORTHO",
+      "ortho_scale": 1.5,
+      "sha256": "f02ed36b6220e9dd08a6af0c4dfe8b1396327ed495f0f46d44c5f5f23a9cafe3",
+      "file": "renders/head-front-000.png",
+      "seconds": 22.97648596763611
+    },
+    {
+      "angle": 45,
+      "camera": "P55_ORTHO_045",
+      "type": "ORTHO",
+      "ortho_scale": 1.5,
+      "sha256": "cc295a928601d19dec668c0266f5ebf74de8efb93e1648bf5e1403e315562e56",
+      "file": "renders/head-three-quarter-045.png",
+      "seconds": 25.253807067871094
+    },
+    {
+      "angle": 90,
+      "camera": "P55_ORTHO_090",
+      "type": "ORTHO",
+      "ortho_scale": 1.5,
+      "sha256": "9dd7bb559f7637a8ae94e4faaa692e440d2ebf93daf7c927be608ce22c7e1f41",
+      "file": "renders/head-profile-090.png",
+      "seconds": 26.984422206878662
+    },
+    {
+      "angle": 180,
+      "camera": "P55_ORTHO_180",
+      "type": "ORTHO",
+      "ortho_scale": 1.5,
+      "sha256": "f510c8fc7c148aefe382aeaebe802b14ce55bb3f07ad1872c719b092648d8628",
+      "file": "renders/head-back-180.png",
+      "seconds": 24.96742010116577
+    }
+  ]
+}

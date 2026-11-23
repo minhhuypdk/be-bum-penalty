@@ -1,0 +1,86 @@
+[
+  {
+    "case": "tolerance_loose",
+    "max_45_projection_delta_px": 1.0148573407999508,
+    "rms_45_projection_delta_px": 0.2928650262267295,
+    "residual": {
+      "front": {
+        "samples": 11,
+        "mean_px": 25.238600862245594,
+        "rms_px": 35.459003183502816,
+        "max_px": 59.823889978832035,
+        "note": "cage edge midpoint to skin polyline, not evaluated render silhouette"
+      },
+      "profile": {
+        "samples": 30,
+        "mean_px": 20.813205301961712,
+        "rms_px": 22.79455536558347,
+        "max_px": 34.43377584392224,
+        "note": "cage edge midpoint to skin polyline, not evaluated render silhouette"
+      }
+    }
+  },
+  {
+    "case": "tolerance_tight",
+    "max_45_projection_delta_px": 1.2737968020374082,
+    "rms_45_projection_delta_px": 0.3131486705749658,
+    "residual": {
+      "front": {
+        "samples": 12,
+        "mean_px": 23.24366373730191,
+        "rms_px": 33.99399515927641,
+        "max_px": 59.33139615670863,
+        "note": "cage edge midpoint to skin polyline, not evaluated render silhouette"
+      },
+      "profile": {
+        "samples": 32,
+        "mean_px": 22.552196189882117,
+        "rms_px": 24.584414949088906,
+        "max_px": 35.963299204323974,
+        "note": "cage edge midpoint to skin polyline, not evaluated render silhouette"
+      }
+    }
+  },
+  {
+    "case": "occiput_plus",
+    "max_45_projection_delta_px": 0.8514630726428167,
+    "rms_45_projection_delta_px": 0.5287238465408207,
+    "residual": {
+      "front": {
+        "samples": 14,
+        "mean_px": 20.609693708312413,
+        "rms_px": 31.21155584560215,
+        "max_px": 58.9228303703052,
+        "note": "cage edge midpoint to skin polyline, not evaluated render silhouette"
+      },
+      "profile": {
+        "samples": 29,
+        "mean_px": 20.95369690600448,
+        "rms_px": 22.957600102240846,
+        "max_px": 35.14672068834059,
+        "note": "cage edge midpoint to skin polyline, not evaluated render silhouette"
+      }
+    }
+  },
+  {
+    "case": "occiput_minus",
+    "max_45_projection_delta_px": 0.8514659937047497,
+    "rms_45_projection_delta_px": 0.5287287517851801,
+    "residual": {
+      "front": {
+        "samples": 14,
+        "mean_px": 20.609223802133336,
+        "rms_px": 31.211655332650807,
+        "max_px": 58.92360074948623,
+        "note": "cage edge midpoint to skin polyline, not evaluated render silhouette"
+      },
+      "profile": {
+        "samples": 30,
+        "mean_px": 21.223065219944726,
+        "rms_px": 23.231076901119565,
+        "max_px": 35.07727622618183,
+        "note": "cage edge midpoint to skin polyline, not evaluated render silhouette"
+      }
+    }
+  }
+]

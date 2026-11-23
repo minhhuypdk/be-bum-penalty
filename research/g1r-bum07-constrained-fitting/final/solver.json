@@ -1,0 +1,91 @@
+{
+  "iterations": [
+    {
+      "iteration": 0,
+      "step": 0.5,
+      "max_update_H": 0.041167250303505036,
+      "contour_edges": {
+        "front": 40,
+        "profile": 40
+      }
+    },
+    {
+      "iteration": 1,
+      "step": 0.5,
+      "max_update_H": 0.026250495302184595,
+      "contour_edges": {
+        "front": 40,
+        "profile": 40
+      }
+    },
+    {
+      "iteration": 2,
+      "step": 0.25,
+      "max_update_H": 0.010397417376332756,
+      "contour_edges": {
+        "front": 40,
+        "profile": 40
+      }
+    },
+    {
+      "iteration": 3,
+      "step": 0.25,
+      "max_update_H": 0.007833162629935754,
+      "contour_edges": {
+        "front": 40,
+        "profile": 40
+      }
+    },
+    {
+      "iteration": 4,
+      "step": 0.0625,
+      "max_update_H": 0.004107334904819582,
+      "contour_edges": {
+        "front": 40,
+        "profile": 40
+      }
+    },
+    {
+      "iteration": 5,
+      "step": 0.0625,
+      "max_update_H": 0.001522416306665368,
+      "contour_edges": {
+        "front": 40,
+        "profile": 40
+      }
+    },
+    {
+      "iteration": 6,
+      "step": 0.03125,
+      "max_update_H": 0.0007169810954840962,
+      "contour_edges": {
+        "front": 40,
+        "profile": 40
+      }
+    },
+    {
+      "iteration": 7,
+      "step": 0.015625,
+      "max_update_H": 0.000348099626696386,
+      "contour_edges": {
+        "front": 40,
+        "profile": 40
+      }
+    }
+  ],
+  "front": {
+    "samples": 40,
+    "mean_px": 1.4224573981667006,
+    "rms_px": 1.5011179669230648,
+    "max_px": 2.5823636098347524,
+    "note": "cage section-envelope at fixed heights; not evaluated render contour"
+  },
+  "profile": {
+    "samples": 40,
+    "mean_px": 3.9711247733574586,
+    "rms_px": 6.145561869526859,
+    "max_px": 21.89581402962295,
+    "note": "cage section-envelope at fixed heights; not evaluated render contour"
+  },
+  "max_delta_H": 0.08799286382854263
+}

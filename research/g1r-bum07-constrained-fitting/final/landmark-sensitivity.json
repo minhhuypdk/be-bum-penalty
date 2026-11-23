@@ -1,0 +1,46 @@
+[
+  {
+    "case": "visible_contours_plus_band",
+    "front_width_shift_px": 7,
+    "profile_depth_shift_px": 8,
+    "max_45_projection_delta_px": 9.699145073092156,
+    "rms_45_projection_delta_px": 3.361040120996863,
+    "front_residual": {
+      "samples": 40,
+      "mean_px": 0.4086783338857404,
+      "rms_px": 0.5464439952500909,
+      "max_px": 2.0138281027755287,
+      "note": "cage section-envelope at fixed heights; not evaluated render contour"
+    },
+    "profile_residual": {
+      "samples": 40,
+      "mean_px": 2.700227147409032,
+      "rms_px": 5.158896976244016,
+      "max_px": 21.878501864958153,
+      "note": "cage section-envelope at fixed heights; not evaluated render contour"
+    },
+    "saved_as_art_candidate": false
+  },
+  {
+    "case": "visible_contours_minus_band",
+    "front_width_shift_px": -7,
+    "profile_depth_shift_px": -8,
+    "max_45_projection_delta_px": 5.584341108206098,
+    "rms_45_projection_delta_px": 2.045983784931017,
+    "front_residual": {
+      "samples": 40,
+      "mean_px": 0.7753569603215593,
+      "rms_px": 0.9407763722544199,
+      "max_px": 2.3047063200268534,
+      "note": "cage section-envelope at fixed heights; not evaluated render contour"
+    },
+    "profile_residual": {
+      "samples": 40,
+      "mean_px": 8.459656661894723,
+      "rms_px": 9.549826975032722,
+      "max_px": 23.1380801987657,
+      "note": "cage section-envelope at fixed heights; not evaluated render contour"
+    },
+    "saved_as_art_candidate": false
+  }
+]
