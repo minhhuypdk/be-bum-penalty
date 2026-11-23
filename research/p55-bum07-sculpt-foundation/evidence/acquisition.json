@@ -1,0 +1,9 @@
+{
+  "url": "https://download.blender.org/demo/asset-bundles/human-base-meshes/human-base-meshes-bundle-v1.4.1.zip",
+  "sha256": "811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515",
+  "matches_P54": true,
+  "bytes": 50643039,
+  "original_archive_preserved_locally": "/workspace/bum07-source-archives/human-base-meshes-bundle-v1.4.1.zip",
+  "repository_distribution": "Only exact selected-object snapshot, not whole bundle",
+  "new_download_HTTP": 200
+}

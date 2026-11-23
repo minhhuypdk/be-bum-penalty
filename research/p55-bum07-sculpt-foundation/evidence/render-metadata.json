@@ -1,0 +1,56 @@
+{
+  "source": "Actual Blender4.3.2 CyclesCPU; donor Basis, not BUM; no AI/postprocessing",
+  "native_SHA256": "d647c19dc9b0cefd5bf236493eada62c1f42db565b8e731a78b4594998c5f9bc",
+  "resolution": [
+    1200,
+    1600
+  ],
+  "samples": 32,
+  "head_unchanged_all_views": true,
+  "renders": [
+    {
+      "angle": 0,
+      "file": "renders/donor-front-000.png",
+      "camera": "P55_ORTHO_000",
+      "type": "ORTHO",
+      "ortho_scale": 1.5,
+      "head_fingerprint": "1c364b7f8915f05c5ddb0dec94ddcf709e19c61d1dc164cfa0fd6b90fda8c4a1",
+      "duration_seconds": 23.235,
+      "SHA256": "a9510cdd92b9f6aaeec56f92833de2391a9007e00c59852c513a3f813d8a839e",
+      "HUD_only_reparented": true
+    },
+    {
+      "angle": 45,
+      "file": "renders/donor-three-quarter-045.png",
+      "camera": "P55_ORTHO_045",
+      "type": "ORTHO",
+      "ortho_scale": 1.5,
+      "head_fingerprint": "1c364b7f8915f05c5ddb0dec94ddcf709e19c61d1dc164cfa0fd6b90fda8c4a1",
+      "duration_seconds": 23.507,
+      "SHA256": "d7335c941ab9cc9a74f0461fb9bf0207f2d3fd30ca63d9efb7d2a1aa3f3c7530",
+      "HUD_only_reparented": true
+    },
+    {
+      "angle": 90,
+      "file": "renders/donor-profile-090.png",
+      "camera": "P55_ORTHO_090",
+      "type": "ORTHO",
+      "ortho_scale": 1.5,
+      "head_fingerprint": "1c364b7f8915f05c5ddb0dec94ddcf709e19c61d1dc164cfa0fd6b90fda8c4a1",
+      "duration_seconds": 25.433,
+      "SHA256": "5184839a2128728d597ccfdd98b2da98b22972caccd6477c0cbccd563fd0c91d",
+      "HUD_only_reparented": true
+    },
+    {
+      "angle": 180,
+      "file": "renders/donor-back-180.png",
+      "camera": "P55_ORTHO_180",
+      "type": "ORTHO",
+      "ortho_scale": 1.5,
+      "head_fingerprint": "1c364b7f8915f05c5ddb0dec94ddcf709e19c61d1dc164cfa0fd6b90fda8c4a1",
+      "duration_seconds": 20.961,
+      "SHA256": "4c2b65be601b34236c8b87248d691b867a76b88f4b2f21f4792b3dea6456e9a4",
+      "HUD_only_reparented": true
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "file": "donor/head-generic-source-snapshot.blend",
+    "source_geometry_UV_all_keys_exact": true,
+    "one_head_mesh_only": true,
+    "vertices": 318,
+    "quad_faces": 316,
+    "license": "CC0",
+    "author": "Paul Kotelevets",
+    "edit_mode_enter_exit_without_change": true,
+    "native_SHA_before": "bd9daf616dfc965546199c13bb696466811b4c920ed60cf2af7e40413f034453",
+    "native_SHA_after": "bd9daf616dfc965546199c13bb696466811b4c920ed60cf2af7e40413f034453",
+    "no_file_save": true,
+    "armatures": 0,
+    "actions": 0
+  },
+  {
+    "file": "bum07-p55-sculpt-workspace.blend",
+    "source_geometry_UV_all_keys_exact": true,
+    "one_head_mesh_only": true,
+    "vertices": 318,
+    "quad_faces": 316,
+    "license": "CC0",
+    "author": "Paul Kotelevets",
+    "edit_mode_enter_exit_without_change": true,
+    "native_SHA_before": "d647c19dc9b0cefd5bf236493eada62c1f42db565b8e731a78b4594998c5f9bc",
+    "native_SHA_after": "d647c19dc9b0cefd5bf236493eada62c1f42db565b8e731a78b4594998c5f9bc",
+    "no_file_save": true,
+    "armatures": 0,
+    "actions": 0,
+    "evaluated_head_H": 1.0,
+    "triangles_evaluated": 2528,
+    "head_visible": true,
+    "cameras": [
+      {
+        "name": "P55_ORTHO_000",
+        "type": "ORTHO",
+        "angle_degrees": 0,
+        "location": [
+          -0.0,
+          -12.0,
+          4.5
+        ],
+        "ortho_scale": 1.5,
+        "projected_1H_pixels": 1066.6666746139526
+      },
+      {
+        "name": "P55_ORTHO_045",
+        "type": "ORTHO",
+        "angle_degrees": 45,
+        "location": [
+          -8.485280990600586,
+          -8.485280990600586,
+          4.5
+        ],
+        "ortho_scale": 1.5,
+        "projected_1H_pixels": 1066.6666984558105
+      },
+      {
+        "name": "P55_ORTHO_090",
+        "type": "ORTHO",
+        "angle_degrees": 90,
+        "location": [
+          -12.0,
+          -7.347880586115415e-16,
+          4.5
+        ],
+        "ortho_scale": 1.5,
+        "projected_1H_pixels": 1066.6666746139526
+      },
+      {
+        "name": "P55_ORTHO_180",
+        "type": "ORTHO",
+        "angle_degrees": 180,
+        "location": [
+          -1.469576117223083e-15,
+          12.0,
+          4.5
+        ],
+        "ortho_scale": 1.5,
+        "projected_1H_pixels": 1066.6666984558105
+      }
+    ],
+    "packed_reference_images": 7,
+    "workspaces": [
+      "Animation",
+      "BUM07_README",
+      "BUM07_REFERENCE_BOARD",
+      "BUM07_SCULPT",
+      "Compositing",
+      "Geometry Nodes",
+      "Rendering",
+      "Sculpting",
+      "Shading",
+      "Texture Paint",
+      "UV Editing"
+    ],
+    "empty_checkpoint_collections": [
+      "02_G2_FACE__EMPTY_PENDING",
+      "03_G3_HAIR__EMPTY_PENDING",
+      "04_APPROVED_CHECKPOINTS__EMPTY"
+    ],
+    "unpacked_file_images": [],
+    "unpacked_fonts": [],
+    "shape_key_values_zero": true,
+    "full_body_5H": "NOT_MEASURED; head only",
+    "GUI_visual_inspection": "See separate gui-verification.json; not established by this headless audit",
+    "unit_system": "NONE"
+  }
+]

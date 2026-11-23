@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-11-23T07:37:09.784508+00:00",
+  "method": "Blender4.3.2 real GUI on temporary Xvfb1600x1000; raw desktop screenshots, no retouch",
+  "shared_desktop_tools_available": false,
+  "SCULPT_layout_visually_verified": true,
+  "REFERENCE_BOARD_visually_verified": true,
+  "reference_board_Object_Mode": true,
+  "reference_images_visible": 7,
+  "native_SHA256": "d647c19dc9b0cefd5bf236493eada62c1f42db565b8e731a78b4594998c5f9bc",
+  "only_UI_changed_no_sculpt": true,
+  "screenshots": {
+    "evidence/gui/workspace-sculpt.png": "a598b6be6901e20169d7bbfe4addc67840c0432e835de41710f58e2b7b2aec63",
+    "evidence/gui/reference-board.png": "29778e10c8ca1bd76847447f7f9fd36225451664440ccd21bf95575ec8ce4d36"
+  },
+  "limitations": "No brush sculpt was performed. UI operability does not prove art quality.",
+  "ruler_margin": "Technical ruler moved to right margin so profile silhouette is not covered; no head change"
+}

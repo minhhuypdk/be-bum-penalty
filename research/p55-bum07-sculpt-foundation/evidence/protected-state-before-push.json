@@ -1,0 +1,19 @@
+{
+  "checked_at": "2026-11-23T07:21:40.137844+00:00",
+  "main": "c3567aff87ce54adfa251895cecc2247c4d4b705",
+  "PR2": {
+    "headRefOid": "7ef321881935874e4349b486f8f2a7f4836920cd",
+    "isDraft": true,
+    "mergedAt": null,
+    "state": "OPEN"
+  },
+  "Pages_source": {
+    "branch": "main",
+    "path": "/"
+  },
+  "Pages_build_type": "legacy",
+  "Pages_HTML_SHA256": "6477b3465f5ef71ea7ca2632da3856ff3bf282918e69069b775dc57100acf587",
+  "R_SHA256": "0ce88597f399fb11fb3c0664bafba8523bb7de80d4a1ec04ab22d23d5c4e85bc",
+  "R_matches_original_manifest": true,
+  "Supabase_requests": 0
+}

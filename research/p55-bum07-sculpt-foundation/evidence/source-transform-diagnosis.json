@@ -1,0 +1,89 @@
+{
+  "source_native_SHA256": "3c121505651140ceb4d69fd1d8923f7788ffadd81672f5be14845a5f2c75c137",
+  "before_dependency_update": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "after_dependency_update_original": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      2.094048261642456
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -0.08929308503866196
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.049150094389915466
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_location": [
+    2.094048261642456,
+    -0.08929308503866196,
+    0.049150094389915466
+  ],
+  "snapshot_matrix_after_reopen": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      2.094048261642456
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -0.08929308503866196
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.049150094389915466
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "snapshot_preserves_original_transform": true,
+  "diagnosis": "Initial build recorded cached identity matrix before dependency graph update. Snapshot actual transform is correct. Fix metadata/audit, not donor geometry.",
+  "no_native_file_saved": true
+}

@@ -1,0 +1,21 @@
+{
+  "phase": "P5.5_FOUNDATION_ONLY",
+  "checked_at": "2026-11-23T07:39:51.666230+00:00",
+  "native_readback_editability": "PASS",
+  "source_cage_UV_10_keys_preserved": "PASS",
+  "source_transform_rechecked": "PASS per source-transform-diagnosis.json, no source geometry altered",
+  "GUI_layout_and_reference_board": "PASS with raw screenshots",
+  "four_real_donor_renders": "PASS; no AI/postprocessing",
+  "all_four_views_visually_checked": true,
+  "normalized_head_H": 1.0,
+  "full_body_5H": "NOT_MEASURED; head only",
+  "new_BUM_sculpt": false,
+  "manual_brush_test": false,
+  "hair_rig_animation_GLTF_created": false,
+  "artist_hired": false,
+  "purchases": 0,
+  "Supabase_requests": 0,
+  "art_approval": false,
+  "next_stage_started": false,
+  "stop": "P5.5; owner review and a person authorized to sculpt required before production"
+}

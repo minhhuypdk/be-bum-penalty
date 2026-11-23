@@ -1,0 +1,173 @@
+{
+  "baseline": "2f96d880b15b6d259b2f5bfe0080a39e3c0537e1",
+  "source_native_sha256": "3c121505651140ceb4d69fd1d8923f7788ffadd81672f5be14845a5f2c75c137",
+  "zip_sha256": "811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515",
+  "asset": "Head - Generic Topology",
+  "author": "Paul Kotelevets",
+  "license": "CC0",
+  "snapshot": "donor/head-generic-source-snapshot.blend",
+  "snapshot_preserves_original_object_transform": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      2.094048261642456
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -0.08929308503866196
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.049150094389915466
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_modifiers": [
+    {
+      "name": "Subdivision",
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 2
+    }
+  ],
+  "workspace_modifiers": [
+    {
+      "name": "Subdivision",
+      "type": "SUBSURF",
+      "levels": 1,
+      "render_levels": 1
+    }
+  ],
+  "geometry_signatures": {
+    "cage_vertices": "1a796daa2a0258b247b50b23cdcb2262772f58dcdd86944d6e9eaabb7260a63a",
+    "polygons": "7354da21020f145b1e76792837c5916d434f9b9689e53b80679ccd6adb0a4b3a",
+    "UV": {
+      "UVMap": "ba5e312453b92ceb631df10870518f1d7fffc2a8a5c7f0b0a3b36f396dc09665"
+    },
+    "shape_keys": {
+      "Basis": "1a796daa2a0258b247b50b23cdcb2262772f58dcdd86944d6e9eaabb7260a63a",
+      "Real_MALE": "4d97486846a2d97a350febf0ed8b8475229459f39660158c9b0caf133c5b6bc5",
+      "Real_FEMALE": "2505e497f0d856e55e2cb9c1aed6e8a48e458c8e9e686f3e7d9ee71a07145f1c",
+      "Real_Kid": "719825ffb9978e0182aa728b3cf63b4c36170ff4764f0bfd1d8106d519f70287",
+      "Toon_MALE": "15bc82b9529583acea09d57bc0ef20e5e7898b8416e98a41ba73943e11d26cb7",
+      "Toon_FEMALE": "83bd9c5355800b12f01c76a0329fa1f4b2f28d1464c44fb55f8e8386a790b20b",
+      "Toon_Anime_Kid": "9b0408e37bb334b3058ee8eed5edb027d6cd042d028480bcb85da4b158db93fb",
+      "Toon Animal": "08710181fef884d0459e6e6817f39fa0d344f088aefb0bff11d9fb7bd4d2088e",
+      "Ork": "bfea2c5640609108958da9bcffc323e30935f224d9b5a35e5347f94ca6fa59a2",
+      "Suzanne": "696c4bfc3c601d4dd863e19b6b4334d53ba18d40325e8c5f71a5c64b9066846f"
+    },
+    "key_values": {
+      "Basis": 0.0,
+      "Real_MALE": 0.0,
+      "Real_FEMALE": 0.0,
+      "Real_Kid": 0.0,
+      "Toon_MALE": 0.0,
+      "Toon_FEMALE": 0.0,
+      "Toon_Anime_Kid": 0.0,
+      "Toon Animal": 0.0,
+      "Ork": 0.0,
+      "Suzanne": 0.0
+    }
+  },
+  "geometry_UV_all_keys_unchanged": true,
+  "evaluated_source_local_bounds": {
+    "min": [
+      -0.08288921415805817,
+      -0.07889384031295776,
+      -0.08917480707168579
+    ],
+    "max": [
+      0.08288921415805817,
+      0.13542547821998596,
+      0.13594496250152588
+    ]
+  },
+  "H_source_units": 0.22511976957321167,
+  "uniform_scale": 4.4420798843914415,
+  "workspace_matrix_world": [
+    [
+      4.442080020904541,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      4.442080020904541,
+      0.0,
+      -0.1255590319633484
+    ],
+    [
+      0.0,
+      0.0,
+      4.442080020904541,
+      4.396121501922607
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "H_datum": "evaluated neutral head Subsurf1, crownZ5/chinZ4; no full body ratio measured",
+  "references": [
+    {
+      "name": "B_P51_AI_CONCEPT",
+      "source": "p53b1-bum07-head-sculpt/reference/B-selected-P51.png",
+      "sha256": "6f62491978a2620b2184cbcc67ed9970b1df724491630716bdca3f5bc81d9332",
+      "packed": true
+    },
+    {
+      "name": "P52R_AI_FRONT",
+      "source": "p52r-bum07-design-lock/turnaround/06-neutral-face-000.png",
+      "sha256": "aa8ce88ae35114894de91adda7706b864190d83960aed3df88a4ac7f97c2dba0",
+      "packed": true
+    },
+    {
+      "name": "P52R_AI_45",
+      "source": "p52r-bum07-design-lock/expressions/01-neutral-045.png",
+      "sha256": "62b3278451e23219d127b0f4dfb6e55b68f5b7aaae38bcc8c82a310d4e1866b0",
+      "packed": true
+    },
+    {
+      "name": "P52R_AI_PROFILE",
+      "source": "p52r-bum07-design-lock/turnaround/03-profile-090.png",
+      "sha256": "8b58220172e2c4a90db44903773d43c77ddb16c3a0847289795044fde6605ad6",
+      "packed": true
+    },
+    {
+      "name": "P52R_AI_BACK",
+      "source": "p52r-bum07-design-lock/turnaround/04-back-180.png",
+      "sha256": "935fc5f339de736c1d9f3ae68276e9ac3136d394224624a44f390ec038a0a350",
+      "packed": true
+    },
+    {
+      "name": "R_BLENDER_FRONT",
+      "source": "p53ar-bum07-refinement/renders/after/face-front-000.png",
+      "sha256": "256aef467f9fcac50184cddcaf27d0d81644769f4994f0208df8bacf1669804b",
+      "packed": true
+    },
+    {
+      "name": "R_BLENDER_45",
+      "source": "p53ar-bum07-refinement/renders/after/face-three-quarter-045.png",
+      "sha256": "141bfc85861c8a4f3e55692e9ef76fc619ddfe75de0cde1168459d56b5ec0238",
+      "packed": true
+    }
+  ],
+  "reference_images_packed": true,
+  "production_sculpt_started": false,
+  "art_approval": false,
+  "scope": "One donor head only; new technical scene/cameras/Hguide/referenceboard/clay, not BUM facial design",
+  "transform_record_correction": "See source-transform-diagnosis.json: stale cached identity record corrected from verified source; snapshot unchanged"
+}
