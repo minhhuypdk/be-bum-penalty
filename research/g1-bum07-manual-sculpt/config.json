@@ -1,0 +1,16 @@
+{
+  "stage": "PREPARATION_ONLY_WAITING_FOR_HUMAN_SCULPT",
+  "baseline_commit": "aa3f95c7003783ab3f25f72312fcf8b6d803dbeb",
+  "source_workspace": "../p55-bum07-sculpt-foundation/bum07-p55-sculpt-workspace.blend",
+  "before": "checkpoints/G1-before.blend",
+  "working": "working/G1-working.blend",
+  "before_sha256": "d647c19dc9b0cefd5bf236493eada62c1f42db565b8e731a78b4594998c5f9bc",
+  "after": "after/G1-after.blend",
+  "after_exists": false,
+  "head_source": "Head - Generic Topology / Paul Kotelevets / CC0",
+  "concept": "B \u2014 Gi\u00f3 S\u00e2n C\u1ecf",
+  "minimum_basis_delta_H_for_changed_gate": 1e-05,
+  "art_approval": "NOT_REQUESTED_PREPARATION_ONLY",
+  "working_initial_sha256": "2cbed040131586b1ba601b1e7a9ea0dba27b7df06ae8a34649c2e3169f3fe036",
+  "working_initial_geometry_changed": false
+}

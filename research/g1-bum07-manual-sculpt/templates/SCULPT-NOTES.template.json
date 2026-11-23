@@ -1,0 +1,15 @@
+{
+  "stage": "G1_MANUAL_SILHOUETTE",
+  "artist": "",
+  "manual_sculpt_confirmed": false,
+  "completed_at": "",
+  "baseline_commit": "aa3f95c7003783ab3f25f72312fcf8b6d803dbeb",
+  "baseline_sha256": "d647c19dc9b0cefd5bf236493eada62c1f42db565b8e731a78b4594998c5f9bc",
+  "regions_changed": [],
+  "manual_tools_used": [],
+  "changes_summary": "",
+  "shape_keys_handling": "",
+  "known_issues": "",
+  "reference_direction": "B — Gió Sân Cỏ; không A/C",
+  "owner_approval": "PENDING"
+}

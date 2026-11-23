@@ -1,0 +1,7 @@
+__pycache__/
+*.blend1
+incoming/*
+!incoming/README.md
+reviews/*
+!reviews/README.md
+working/G1-working-*.blend

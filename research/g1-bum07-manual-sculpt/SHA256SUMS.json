@@ -1,0 +1,22 @@
+{
+  ".gitignore": "3f1a3918c14d20c0b52c1e2a845a01623df89abbde8ceedbfe709f22f0279283",
+  "CHECKLIST.md": "adb7fd7534c976d1a5413b484ceb9bb684032ac902947941e6fabb0326352027",
+  "INTAKE.md": "e37f06a959a02ff9974f0bdb5a6ca81ad7ac98712b6bbb69294f8d63564817a3",
+  "MANUAL-SCULPT-GUIDE.md": "c33d8db7fb428bdb8dba6c641de507f5f6e67fedfc840782da683e29dc973dea",
+  "README.md": "588f481c4a2c879f2bcf97b7260c7087700b1cca8f95c11a7d3d7ce7dbd8b226",
+  "after/README.md": "069e37649dcee3dad836baec2f5d98c63fe02c952a8dfb0db2533b0970b9a2fa",
+  "checkpoints/G1-before.blend": "d647c19dc9b0cefd5bf236493eada62c1f42db565b8e731a78b4594998c5f9bc",
+  "config.json": "ba6dcc5fd2e4ab9331a02cf465f040da26fa5cfe7cf580e826a635d614729985",
+  "evidence/preparation-handoff.json": "d4ff2b7bbda2074f0491e5cbb8f50d52af56fcbab71196a4d6264dbe8471175e",
+  "evidence/preparation-test/baseline-contract.json": "1c9c9f27050e4ea39fe64573c3111b3ff3ddf778abe41d94b999550a9d558e47",
+  "evidence/preparation-test/preparation-test.json": "6295dd68a635e66ae1053a80cfda53a3c5d2c094b16f58406dbb7adb7ca37313",
+  "evidence/protected-state-before-push.json": "1045adacf70fac2581ba705d48ceb9c8ba6f57fcfe1b3b923373730f63f02db0",
+  "incoming/README.md": "82b6e09e6f5a86eef066311a81a1f96528ade1a98e744b4f3d84f51d782fc9e4",
+  "reviews/README.md": "ac2cb0c9594840bec4808671bc0263cde49fc1500a4e4a79977dc316d3b422a8",
+  "templates/CHANGE-NOTES.template.md": "7864fa99d3ed2c6c817b36f6d1ec2389dbe8b5e6381d0fd03ed312ed0f933564",
+  "templates/SCULPT-NOTES.template.json": "cdb44441826c069776bccae18049928df1e85f7cdcfb42aa4cad2a040111dd76",
+  "tools/g1_tools.py": "385afd1384a1afbeaf8be114ef22d3a4c43ae7bc96efeacc9957a505f1275e0d",
+  "tools/scene_contract.py": "1e7a1102ab6f5058e1fb12c7b05c7440f654f677551edada04031f858cca6754",
+  "tools/verify-preparation.py": "2d7bd3db436a07b81474af93035743a419300b83a3d56f6a6265900da4f8164b",
+  "working/G1-working.blend": "2cbed040131586b1ba601b1e7a9ea0dba27b7df06ae8a34649c2e3169f3fe036"
+}

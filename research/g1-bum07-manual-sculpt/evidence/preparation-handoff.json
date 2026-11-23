@@ -1,0 +1,20 @@
+{
+  "stage": "G1_PREPARATION_ONLY",
+  "checked_at": "2026-11-23T08:06:42.659710+00:00",
+  "baseline_commit": "aa3f95c7003783ab3f25f72312fcf8b6d803dbeb",
+  "before_byte_exact_P55": true,
+  "working_copy_only_text_and_scene_metadata_changed": true,
+  "head_UV_10keys_references_H_ortho_setup_preserved": true,
+  "Blender_tooling_smoke_version": "4.3.2",
+  "unchanged_copy_rejected_as_sculpt": true,
+  "unfilled_notes_rejected": true,
+  "manual_sculpt_performed_by_Codex": false,
+  "manual_submission_received": false,
+  "G1_after_created": false,
+  "new_images_rendered": false,
+  "G1_acceptance_report_created": false,
+  "artist_audit_render_positive_path": "NOT_RUN_NO_REAL_SUBMISSION",
+  "art_result": "NOT_EVALUATED",
+  "G2_G3_rig_GLTF_game_started": false,
+  "stop": "Preparation complete; wait for human sculpt file before submission audit/render/package"
+}

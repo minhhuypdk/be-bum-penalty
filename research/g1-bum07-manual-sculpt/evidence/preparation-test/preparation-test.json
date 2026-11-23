@@ -1,0 +1,56 @@
+{
+  "scope": "PREPARATION_TOOLING_TEST_ONLY_NOT_G1_AUDIT_OR_ACCEPTANCE",
+  "baseline_sha256": "d647c19dc9b0cefd5bf236493eada62c1f42db565b8e731a78b4594998c5f9bc",
+  "working_sha256": "2cbed040131586b1ba601b1e7a9ea0dba27b7df06ae8a34649c2e3169f3fe036",
+  "working_binary_differs_due_to_metadata": true,
+  "baseline_and_working_head_UV_keys_setup_identical": true,
+  "unchanged_copy_refused_as_sculpt": {
+    "technical_review_ready": false,
+    "errors": [
+      "NO_REAL_BASIS_GEOMETRY_CHANGE"
+    ],
+    "changed_vertices_above_threshold": 0,
+    "threshold_H": 1e-05,
+    "max_basis_delta_H": 0.0,
+    "changed_key_data": [],
+    "before_ratios": {
+      "min": [
+        -0.36820051074028015,
+        -0.4760117828845978,
+        4.0
+      ],
+      "max": [
+        0.36820051074028015,
+        0.4760117530822754,
+        5.0
+      ],
+      "height_H_reference": 1.0,
+      "width_over_height": 0.7364010214805603,
+      "depth_over_height": 0.9520235359668732,
+      "triangles_evaluated": 2528
+    },
+    "after_ratios": {
+      "min": [
+        -0.36820051074028015,
+        -0.4760117828845978,
+        4.0
+      ],
+      "max": [
+        0.36820051074028015,
+        0.4760117530822754,
+        5.0
+      ],
+      "height_H_reference": 1.0,
+      "width_over_height": 0.7364010214805603,
+      "depth_over_height": 0.9520235359668732,
+      "triangles_evaluated": 2528
+    },
+    "art_result": "NOT_EVALUATED_OWNER_REVIEW_REQUIRED",
+    "authorship": "Requires human notes; coordinates cannot prove manual authorship"
+  },
+  "G1_after_exists": false,
+  "new_render_produced": false,
+  "unfilled_notes_rejected": true,
+  "actual_artist_audit_and_render_positive_path": "NOT_RUN_NO_REAL_SUBMISSION",
+  "G1_result": "NOT_PERFORMED_WAITING_FOR_HUMAN"
+}
